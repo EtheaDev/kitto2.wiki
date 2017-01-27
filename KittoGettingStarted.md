@@ -1,16 +1,16 @@
 # Getting started with Kitto #
 
-Currently Kitto requires Delphi XE3 or later. The first thing you need to do is setup your development/testing environment. Follow the instructions here:
+Currently Kitto requires Delphi 10.1 Berlin. The first thing you need to do is setup your development/testing environment. Follow the instructions here:
 
   * [Configuring Delphi](KittoConfigurationDelphi)
-  * [Configuring the Web Server](KittoConfigurationApache)
 
 Then you are encouraged to try one of Kitto's built-in examples:
 
   * [HelloKitto](HelloKitto)
   * [TasKitto](TasKitto)
+  * [KEmployee](KEmployee)
 
-Both need a database, which can be [Firebird](http://www.firebirdsql.com/) for both. HelloKitto is also ready for Microsoft SQL Server. If you are feeling adventurous, you could try to use a different database by manually adapting the provided scripts (if you do that, definately send through the fruits of your work so everyone benefits), but we suggest that you start with the unchanged examples in order to minimize troubles.
+They need a database, which can be [Firebird](http://www.firebirdsql.com/). HelloKitto is also ready for Microsoft SQL Server. If you are feeling adventurous, you could try to use a different database by manually adapting the provided scripts (if you do that, definately send through the fruits of your work so everyone benefits), but we suggest that you start with the unchanged examples in order to minimize troubles.
 
 Assuming you have you environment set up correctly, you just need to open an example's project, compile and run it, then navigate to it in a browser.
 
