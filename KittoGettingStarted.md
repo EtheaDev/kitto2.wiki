@@ -3,7 +3,7 @@
 Currently Kitto requires Delphi 10.1 Berlin. The first thing you need to do is setup your development/testing environment. Follow the instructions here:
 
   * [Configuring Delphi](KittoConfigurationDelphi)
-  * [Configuring the Web Server](KittoConfigurationApache)
+  * [Configuring the Web Server](KittoConfigurationServer)
 
 Then you are encouraged to try one of Kitto's built-in examples:
 
