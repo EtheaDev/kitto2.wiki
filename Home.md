@@ -14,6 +14,4 @@ Start [here](Kitto at a glance) for further information.
 
 Visit [this site](http://kitto.ethea.it) for online demos.
 
-If you feel like discussing Kitto, you can join the [discussion group](https://groups.google.com/forum/#!forum/kitto-discuss) or follow the [blog](http://kittoing.blogspot.it/).
-
 Happy Kittoing!
