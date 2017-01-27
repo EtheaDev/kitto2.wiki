@@ -1,16 +1,12 @@
 # Introduction #
 
-Kitto uses [Delphi WebBroker](http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) as its reference web server.
+Kitto is a Delphi application (or service) that uses [Delphi WebBroker] (http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) to provide a web server.
 
 ---
 
-## Installing ExtJS 6##
+## ExtJS 6##
 
-Kitto includes a copy of ExtJS 6.0 inside `Home/Resources/ext/` path.
-
----
-
-You **can** have different versions of ExtJS (as you can with versions of Kitto), if you indicate the wanted directory name in each Kitto application's config file.
+Kitto already includes a copy of ExtJS 6.0 inside `Home/Resources/ext/` path.
 
 ---
 
