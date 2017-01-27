@@ -2,7 +2,7 @@
   * [Getting started](KittoGettingStarted)
   * Setup
     * [Development: Delphi](KittoConfigurationDelphi)
-    * [Development: Web Server](KittoConfigurationApache)
+    * [Development: Web Server](KittoConfigurationServer)
     * [Deployment](KittoDeployment)
   * [Basic concepts](BasicConcepts)
     * Basic Materials
