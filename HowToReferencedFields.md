@@ -28,5 +28,5 @@ MainTable:
       DisplayLabel: _(Mom's Phone)
 ```
 
-![ReferencedFieldsGrid.png](https://github.com/EtheaDev/kitto/wiki/images/ReferencedFieldsGrid.png)
-![ReferencedFieldsForm.png](https://github.com/EtheaDev/kitto/wiki/images/ReferencedFieldsForm.png)
+![ReferencedFieldsGrid.png](https://github.com/EtheaDev/kitto2/wiki/images/ReferencedFieldsGrid.png)
+![ReferencedFieldsForm.png](https://github.com/EtheaDev/kitto2/wiki/images/ReferencedFieldsForm.png)

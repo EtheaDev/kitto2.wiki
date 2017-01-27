@@ -1,4 +1,4 @@
-![https://github.com/EtheaDev/kitto/wiki/images/Kitto_architecture.png](https://github.com/EtheaDev/kitto/wiki/images/Kitto_architecture.png)
+![https://github.com/EtheaDev/kitto2/wiki/images/Kitto_architecture.png](https://github.com/EtheaDev/kitto2/wiki/images/Kitto_architecture.png)
 
 Right now, Kitto is only at the beginning of its life, but...
 
@@ -16,7 +16,7 @@ Kitto is an engine for creating data-driven web applications. This means that Ki
 
 As such, Kitto is not a general-purpose tool for creating web sites.
 
-![https://github.com/EtheaDev/kitto/wiki/images/Kitto_detailed.png](https://github.com/EtheaDev/kitto/wiki/images/Kitto_detailed.png)
+![https://github.com/EtheaDev/kitto2/wiki/images/Kitto_detailed.png](https://github.com/EtheaDev/kitto2/wiki/images/Kitto_detailed.png)
 
 A Kitto application is based on a set of text files in yaml format called the Metadata. Metadata contains the mapped database objects (Models), the user interface descriptions (Views and Layouts) and the general configuration parameters such as database connection. A Kitto application may as well contain business rules and controllers (custom user interface elements) written in Delphi.
 

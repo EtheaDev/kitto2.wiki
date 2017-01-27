@@ -1,4 +1,4 @@
-![https://github.com/EtheaDev/kitto/wiki/images/kitto_logo_200.png](https://github.com/EtheaDev/kitto/wiki/images/kitto_logo_200.png)
+![https://github.com/EtheaDev/kitto2/wiki/images/kitto_logo_200.png](https://github.com/EtheaDev/kitto2/wiki/images/kitto_logo_200.png)
 
 This second version of Kitto allows to create **Rich Internet Applications** based on a data model that can be mapped onto any database. The client-side part uses **ExtJS 6** (through webbroker technology) to create a fully **AJAX** application, allowing you to build standard and advanced data-manipulating forms in a fraction of the time.
 

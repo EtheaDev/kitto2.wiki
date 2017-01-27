@@ -1,6 +1,6 @@
 # TasKitto #
 
-![TasKitto.png](https://github.com/EtheaDev/kitto/wiki/images/TasKitto.png)
+![TasKitto.png](https://github.com/EtheaDev/kitto2/wiki/images/TasKitto.png)
 
 TasKitto is a sample application that manages a database of a few tables modeling a simple task tracking application. Use it together with the other example applications to explore Kitto and its features, or as a starting point for your own applications.
 
@@ -46,7 +46,7 @@ The features of Kitto used by TasKitto are:
     - Line Chart
   * Data update: usage of a Form view)
 
-![TasKitto_2.png](https://github.com/EtheaDev/kitto/wiki/images/TasKitto_2.png)
+![TasKitto_2.png](https://github.com/EtheaDev/kitto2/wiki/images/TasKitto_2.png)
 
 # Testing #
 
