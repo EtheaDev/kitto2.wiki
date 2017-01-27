@@ -37,9 +37,8 @@ Kitto offers the following features for application development:
 
 Kitto integrates with other tools to implement some of its features:
 
-  * [ExtJS 3.4](http://dev.sencha.com/deploy/ext-3.4.0/examples/) for the client-side user interface.
-  * [ExtPascal](http://code.google.com/p/extpascal/) for generating the ExtJS code and managing the communication with the web server.
-  * [Apache](http://httpd.apache.org/) as a web server, and [FastCGI](http://www.fastcgi.com/) as the communication protocol.
+  * [ExtJS 6.0](http://docs.sencha.com/extjs/6.0.2/index.html) for the client-side user interface.
+  * [WebBroker](http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) as a web server.
   * [dxgettext](http://dxgettext.po.dk/) for localization.
 
 For more information, please read the [Getting started](KittoGettingStarted) guide, download the source code and the examples, and if you have doubts just ask!
