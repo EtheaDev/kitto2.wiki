@@ -5,7 +5,7 @@ Kitto allows to create **Rich Internet Applications** based on a data model that
 
 The major differences of Kitto 2, compared to the first version are:
 
-- ExtPascal the library has been removed
+- ExtPascal library has been removed
 
 - Replacement of Apache + FastCGI with WebBroker technology.
 
