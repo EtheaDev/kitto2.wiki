@@ -19,9 +19,11 @@ Now build and start a Kitto application, for example HelloKitto, and make sure t
 http://localhost:8080/hellokitto/home
 ```
 For Taskitto example:
+```
 http://localhost:8081/taskitto/home
 ```
 For KEmployee example:
+```
 http://localhost:8082/kemployee/home
 ```
 The `-host` parameter indicates the machine where your Kitto application is running. `localhost` is fine for development. Make sure the port number is the same as specified in the Kitto application's `Config.yaml` file (the default setting is `8080`).
