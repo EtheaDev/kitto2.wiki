@@ -1,7 +1,5 @@
 ![https://github.com/EtheaDev/kitto2/wiki/images/Kitto_architecture.png](https://github.com/EtheaDev/kitto2/wiki/images/Kitto_architecture.png)
 
-Right now, Kitto is only at the beginning of its life, but...
-
   * If you fancy about creating a web front-end for that 200-table database you have;
   * If you want it with a sophisticated Ajax-powered rich user interface, with features such as search, filtering, grouping, charts, etc.;
   * If you'd very much like to write your server-side business rules in Delphi;
