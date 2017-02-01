@@ -1,6 +1,8 @@
 # Getting started with Kitto #
 
-Currently Kitto requires Delphi 10.1 Berlin. The first thing you need to do is setup your development/testing environment. Follow the instructions here:
+Currently Kitto requires Delphi 10.1 Berlin. It is possible to use also XE7, XE8, Seattle, but it is not tested by Ethea.
+
+The first thing you need to do is setup your development/testing environment. Follow the instructions here:
 
   * [Configuring Delphi](KittoConfigurationDelphi)
   * [Configuring the Web Server](KittoConfigurationServer)
