@@ -2,7 +2,7 @@
 
 Displays a list of records of a data view, with options for grouping, filtering, viewing, editing and deleting records.
 
-The List controller inherits from the [BorderPanel](BorderPanel), and by default it renders a built-in filter panel in its north region and a [GridPanel](GridPanel) in its center region. You can add other controllers in the other regions or override the center region if you want to add to or replace the grid with something else (say, a [ChartPanel](ChartPanel) or the forthcoming [MultiCardPanel](MultiCardPanel). Currently you cannot override the north region if you use filters (see below).
+The List controller inherits from the [BorderPanel](BorderPanel), and by default it renders a built-in filter panel in its north region and a [GridPanel](GridPanel) in its center region. You can add other controllers in the other regions or override the center region if you want to add to or replace the grid with something else (say, a [ChartPanel](ChartPanel) or a [TemplateDataPanel](TemplateDataPanel). Currently you cannot override the north region if you use filters (see below).
 
 Here is an example that display a grid and a chart inside an [AccordionPanel](AccordionPanel):
 
