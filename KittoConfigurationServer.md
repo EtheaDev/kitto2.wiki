@@ -6,7 +6,7 @@ Kitto is a Delphi application (or service) that uses [Delphi WebBroker] (http://
 
 ## ExtJS 6##
 
-Kitto already includes a copy of ExtJS 6.0 inside `Home/Resources/ext/` path.
+Kitto already includes a copy of ExtJS 6.2 inside `Home/Resources/ext/` path.
 
 ---
 
@@ -14,7 +14,7 @@ Now build and start a Kitto application, for example HelloKitto, and make sure t
 ```
 http://localhost:8080/hellokitto/home
 ```
-For Taskitto example:
+For TasKitto example:
 ```
 http://localhost:8081/taskitto/home
 ```
