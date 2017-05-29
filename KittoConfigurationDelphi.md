@@ -24,7 +24,7 @@ A Kitto application is made up of a Delphi project that you create and maintain,
 
 ## Standard directory layout ##
 
-As you can see in the HelloKitto example, a typical folder structure for Delphi XE3 goes like this:
+As you can see in the HelloKitto example, a typical folder structure for Delphi 10.2 Tokio goes like this:
 
   * HelloKitto
     * Home
@@ -38,7 +38,7 @@ As you can see in the HelloKitto example, a typical folder structure for Delphi 
       * Example.exe (the compiled application)
     * Source
     * Projects
-      * DXE3
+      * D10_2
         * HelloKitto.dproj/dpr (project files)
     * Lib
     * Externals
@@ -48,7 +48,7 @@ As you can see in the HelloKitto example, a typical folder structure for Delphi 
 
 Your application code goes into `Source` and `Projects`, and the project file should be configured to output the compiled dcu files into subdirectories of `Lib`:
 
-<pre>Unit output directory = ..\..\Lib\DXE3\$(Config)\$(Platform)</pre>
+<pre>Unit output directory = ..\..\Lib\$(Version)\D10_2\$(Platform)</pre>
 
 and the exe file into `Home`:
 
@@ -73,22 +73,16 @@ The project should be configured to find Kitto, either in source format:
 
 <pre>Search path = ..\..\Externals\Kitto\Source;<br>
 ..\..\Externals\Kitto\Source\EF;<br>
-..\..\Externals\Kitto\Source\!ThirdParty;<br>
-..\..\Externals\Kitto\Source\!ThirdParty\TPerlRegEx;<br>
-..\..\Externals\Kitto\Source\!ThirdParty\!ExtPascal;<br>
-..\..\Externals\Kitto\Source\!ThirdParty\!ExtPascal\ExtJSWrapper</pre>
+..\..\Externals\Kitto\Source\Ext;<br>
+..\..\Externals\Kitto\Source\!ThirdParty;<br></pre>
 
 or in pre-compiled format:
 
-<pre>Search path = ..\..\Externals\Kitto\Lib\DXE3\$(Config)\$(Platform)</pre>
+<pre>Search path = ..\..\Externals\Kitto\Lib\D10_2\$(Config)\$(Platform)</pre>
 
 ---
 
-TPerlregEx is not used since Delphi XE.
-
----
-
-For the latter version to work, you need to build `Externals\Kitto\Projects\DXE3\Kitto.dproj` at least once.
+For the latter version to work, you need to build `Externals\Kitto\Projects\D10_2\Kitto.dproj` at least once.
 
 ---
 
@@ -113,7 +107,7 @@ If you'd like a centralized setup better, you can change that easily, in one of 
 
   1. You can make Kitto a junction/link so it points to a directory elsewhere. Windows has been supporting file system links for a good while now; you can find a utility to manage them [here](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html).
   1. If you use Subversion, you can define `Kitto` as an external folder that points to a different svn repository.
-  1. You can put Kitto elsewhere and change the search path accordingly in the project options. Be warned that this takes care of the `Kitto\Source` directory, but your application will still need `Kitto/Home` at run time. If you want to move `Kitto\Home` elsewhere as well, you will need to do the following at application startup (for example, in a unit's initialization section:
+  1. You can put Kitto elsewhere and change the search path accordingly in the project options. Be warned that this takes care of the `Kitto\Source` directory, but your application will still need `Kitto\Home` at run time. If you want to move `Kitto\Home` elsewhere as well, you will need to do the following at application startup (for example, in a unit's initialization section:
 
 ```
 
