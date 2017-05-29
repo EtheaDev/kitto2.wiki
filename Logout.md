@@ -1,6 +1,6 @@
-# Logout Controller #
+This is a tool controller, meaning you can add it f. ex. to a menu.
 
-By default closes the session and shows the login form.
+By default, it closes the session and shows the login view (or the main view if the authenticator being used does not need a login view).
 
 For example, you can use the controller in a MainMenu file as following:
 
