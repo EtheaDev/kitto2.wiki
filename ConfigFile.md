@@ -10,12 +10,9 @@ List of first-level config nodes (click on node names for details):
 | [Databases](Config_Databases) | Subnode | Database connections |
 | [Auth](Config_Auth) | Subnode | User authentication settings |
 | [AccessControl](Config_AccessControl) | Subnode | Access control (user privileges) settings |
-| [HomeTinyView](HomeView) | String/Subnode | Specifies the view to display at application startup for device up to 5" (or after login if user authentication is enabled) |
-| [HomeSmallView](HomeView) | String/Subnode | Specifies the view to display at application startup for device 6" to 10" (or after login if user authentication is enabled) |
-| [HomeView](HomeView) | String/Subnode | Specifies the view to display at application startup for device > 10" (or after login if user authentication is enabled) |
+| [HomeyTinyView/HomeSmallView/HomeView](HomeView) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) for client devices up to 5", from 6" to 10" and over 10" respectively  |
 | Ext | Subnode | ExtPascal- and ExtJS-related settings |
 | [Log](Config_Log) | Subnode | Logging-related settings |
-| FastCGI | Subnode | Settings such as the TCP port to use and the session timeout |
 | LanguageId | String | Default user interface language (such as en) |
 | Charset | String | Default charset (normally utf-8) |
 | FOPEnginePath | String | Default FOP Engine Path |
@@ -75,14 +72,9 @@ Log:
     FileName: %APP_PATH%log.txt
   IsEnabled: False
 
-FastCGI:
-  TCPPort: 2202
-  SessionTimeout: 720
-
 FOPEnginePath: %FOP1_1%
 
 JavaScriptLibraries: jquery-2.1.3.min jSignature.min
-# signature
 
 UserFormats:
   Date: dd/mm/yyyy
