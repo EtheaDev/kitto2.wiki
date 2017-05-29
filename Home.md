@@ -19,7 +19,7 @@ A Kitto application is described as a set of easily maintained **YAML** files, k
 
 Kitto was designed by Nando Dessena and its development is sponsored by [Ethea](http://www.ethea.it/), which uses Kitto for internal development projects and client work and provides Kitto-related tools, support and development services.
 
-Start [here](Kitto at a glance) for further information.
+Start [here](Kitto%20at%20a%20glance) for further information.
 
 Visit [this site](http://kitto.ethea.it) for online demos.
 
