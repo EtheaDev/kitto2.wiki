@@ -10,7 +10,7 @@ Plus, you need to provide the System Home directory. While during development th
 
 # Configuring the web server #
 
-Then you need to configure the web server following the steps detailed [here](KittoConfigurationServer).
+You might want to use a Web Server, such as Apache or nginx, as aproxy between your application and the network (in which case we recommend that you serve all static content off the `Resources` subdirectory directly from the separate web server), but you are not required to do so. Your kitto application is a stand-alone web server and you don't need anything else, especially in a development/testing environment.
 
 # Application Tools #
 
