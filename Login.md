@@ -1,5 +1,3 @@
-#Standard login window.
-
 # Introduction #
 
 By default, if you use standard authentication you will get a standard login window when navigating to the application. You can customize the login window by setting some controller properties ore replacing it with a different controller altogether.
@@ -55,3 +53,9 @@ Login:
 ```
 
 Note the `LocalStorageMode` node which causes the window to store user name and password in the browser's persistent local storage. The stored data is fetched back the next time the application is used on that device. Other possible values for `LocalStorageMode` are `UserName` and empty.
+
+***
+
+The Login controller is a Window-based controller; a LoginPanel is also provided in case you need to integrate it into a web page (in which case, as with all Panel-based controllers, you specify the `ContainerElementId` in the yaml file.
+
+***
