@@ -10,7 +10,7 @@ List of first-level config nodes (click on node names for details):
 | [Databases](Config_Databases) | Subnode | Database connections |
 | [Auth](Config_Auth) | Subnode | User authentication settings |
 | [AccessControl](Config_AccessControl) | Subnode | Access control (user privileges) settings |
-| [HomeyTinyView/HomeSmallView/HomeView](HomeView) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) for client devices up to 5", from 6" to 10" and over 10" respectively  |
+| [HomeyTinyView<br>HomeSmallView<br>HomeView](HomeView) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) for client devices up to 5", from 6" to 10" and over 10" respectively  |
 | Ext | Subnode | ExtPascal- and ExtJS-related settings |
 | [Log](Config_Log) | Subnode | Logging-related settings |
 | LanguageId | String | Default user interface language (such as en) |
