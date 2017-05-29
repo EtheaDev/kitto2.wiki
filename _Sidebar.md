@@ -16,6 +16,7 @@
       *  [Form](Form)
       *  [GridPanel](GridPanel)
       *  [ChartPanel](ChartPanel)
+      *  [TemplateDataPanel](TemplateDataPanel)
       *  [Tool Controllers](Tool)
       *  [Login](Login)
       *  [Logout](Logout)
