@@ -20,6 +20,6 @@ Kitto<sup>2</sup> was designed by Nando Dessena and its development is sponsored
 
 Start [here](Kitto%20at%20a%20glance) for further information.
 
-Visit [this site](http://kitto.ethea.it) for online demos.
+Visit [this site](http://www.ethea.it/kitto_demo.html) for online demos.
 
 Happy Kittoing!
