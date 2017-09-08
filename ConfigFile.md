@@ -11,7 +11,7 @@ List of first-level config nodes (click on node names for details):
 | [Auth](Config_Auth) | Subnode | User authentication settings |
 | [AccessControl](Config_AccessControl) | Subnode | Access control (user privileges) settings |
 | [HomeyTinyView<br>HomeSmallView<br>HomeView](HomeView) | String/Subnode | Specifies the view to display at application startup (or after login if user authentication is enabled) for client devices up to 5", from 6" to 10" and over 10" respectively  |
-| Ext | Subnode | ExtPascal- and ExtJS-related settings |
+| ExtJs | Subnode | ExtJS-related settings |
 | [Log](Config_Log) | Subnode | Logging-related settings |
 | LanguageId | String | Default user interface language (such as en) |
 | Charset | String | Default charset (normally utf-8) |
@@ -55,9 +55,9 @@ AccessControl: Null
 # Home is also the default.
 HomeView: Home
 
-Ext:
-  Theme: gray
-  URL: /ext
+ExtJS:
+  Theme: crisp
+  AjaxTimeout: 100000
 
 # Default: en
 LanguageId: it
