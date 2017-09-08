@@ -89,17 +89,17 @@ For the latter version to work, you need to build `Externals\Kitto\Projects\D10_
 
 By default, the System Home is the first existing path in the following list (relative to the executable directory):
 
-  1. ..\Externals\Kitto\Home\
-  1. ..\..\Externals\Kitto\Home\
-  1. ..\..\..\Home\
-  1. %KITTO%\Home\
+<pre>..\Externals\Kitto\Home\<br>
+..\..\Externals\Kitto\Home\<br>
+..\..\..\Home\<br>
+%KITTO%\Home\<br></pre>
 
 If none of the paths above exists, then the Application Home is assumed. This allows you to prepare a zero-configuration setup in which the System and Application Home paths are merged in the default Application Home. As explained [here](KittoDeployment), a typical deployment directory looks like this:
 
   * HelloKitto
 > > HelloKitto.exe
-    * Metadata
-    * Resources
+> > * Metadata
+> > * Resources
 
 ## Setting up a custom System Home ##
 
