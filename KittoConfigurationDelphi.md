@@ -94,12 +94,7 @@ By default, the System Home is the first existing path in the following list (re
 ..\..\..\Home\<br>
 %KITTO%\Home\<br></pre>
 
-If none of the paths above exists, then the Application Home is assumed. This allows you to prepare a zero-configuration setup in which the System and Application Home paths are merged in the default Application Home. As explained [here](KittoDeployment), a typical deployment directory looks like this:
-
-  * HelloKitto
-> > HelloKitto.exe
-> > * Metadata
-> > * Resources
+If none of the paths above exists, then the Application Home is assumed. This allows you to prepare a zero-configuration setup in which the System and Application Home paths are merged in the default Application Home.
 
 ## Setting up a custom System Home ##
 
