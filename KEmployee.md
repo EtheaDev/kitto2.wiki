@@ -1,4 +1,4 @@
-# KEmployee#
+# KEmployee
 
 ![KEmployee.png](https://github.com/EtheaDev/kitto2/wiki/images/KEmployee.png)
 
@@ -8,13 +8,13 @@ Use it together with the other example applications to explore Kitto and its fea
 Copying and renaming the application directory and the project within is the fastest way to create a new application.
 
 # Live Demo #
-[Click here to launch Live Demo of KEmployee](http://kitto.ethea.it/kitto/kemployee)
+[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)
 
 # Features #
 
 The features of Kitto used by KEmployee are:
   * Firebird database (Employee.fdb)
-  * access theme
+  * neptune theme
   * reference with multi-fields key
   * lookup window using a view
   * file authentication 
