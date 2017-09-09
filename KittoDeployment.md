@@ -18,3 +18,4 @@ In case your application uses one of the following tools you need to install spe
 - FOPTool: install Apache FOP 1.1
 - ADOTool: install ADO provider
 - PDFMerge: install Debenu quick PDF
+- ReportBuilderTool: add Kitto.Ext.ReportBuilderTools, to uses of UseKitto.pas (you must have ReportBuilder)
