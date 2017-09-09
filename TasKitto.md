@@ -1,4 +1,4 @@
-# TasKitto #
+[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)# TasKitto #
 
 ![TasKitto.png](https://github.com/EtheaDev/kitto2/wiki/images/TasKitto.png)
 
@@ -7,7 +7,7 @@ TasKitto is a sample application that manages a database of a few tables modelin
 Copying and renaming the application directory and the project within is the fastest way to create a new application.
 
 # Live Demo #
-[Click here to launch Live Demo of TasKitto](http://kitto.ethea.it/kitto/taskitto)
+[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)
 
 # Features #
 
