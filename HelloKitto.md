@@ -10,7 +10,7 @@ Also, copying and renaming the application directory and the project within is t
 [Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)
 # Features #
 
-The features of KItto used by HelloKitto are:
+The features of Kitto used by HelloKitto are:
 
   * Multiple config files:
     * ConfigHelloWorld.yaml defines the smallest possible Kitto application, the classic "Hello World".
