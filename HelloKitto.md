@@ -7,10 +7,10 @@ HelloKitto is a sample application that you can use to explore the Kitto way of 
 Also, copying and renaming the application directory and the project within is the fastest way to create a new application.
 
 # Live Demo #
-[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)
+[Click here to launch Live Demo of Hello Kitto](http://kitto.ethea.it/kitto/hellokitto)
 # Features #
 
-The features of Kitto used by HelloKitto are:
+The features of KItto used by HelloKitto are:
 
   * Multiple config files:
     * ConfigHelloWorld.yaml defines the smallest possible Kitto application, the classic "Hello World".
