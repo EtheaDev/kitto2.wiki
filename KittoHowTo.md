@@ -5,7 +5,7 @@ This page links to a growing collection of small articles about Kitto techniques
 ## Models and Data Access ##
   * [How to define a "Has One" reference between models](RelationshipOneToOne)
   * [How to define a "Has Many" reference between models](RelationshipOneToMany)
-  * [How to define a calculated field] (HowToCalculatedField)
+  * [How to define a calculated field](HowToCalculatedField)
   * [How to use more than one database at a time](HowToMultipleDatabases)
   * [How to enable/disable inserting, editing, deleting records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
