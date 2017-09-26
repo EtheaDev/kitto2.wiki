@@ -10,9 +10,9 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to enable/disable inserting, editing, deleting records](HowToDisableModel)
   * [How to selectively disable editing for single field](HowToDisableFields)
   * [How to upload files to the database](HowToUploadFilesToTheDatabase)
-  * [How to autogenerate a view for a model] (HowToAutogenerateView)
-  * [How to filter data in a reference] (HowToFilterReference)
-  * [How to filter data in a view according to connected user] (HowToFilterData)
+  * [How to autogenerate a view for a model](HowToAutogenerateView)
+  * [How to filter data in a reference](HowToFilterReference)
+  * [How to filter data in a view according to connected user](HowToFilterData)
 
 
 ## User Interface ##
@@ -24,11 +24,11 @@ This page links to a growing collection of small articles about Kitto techniques
   * [How to configure Edit window](HowToConfigureEditWindow)
   * [How to localize an application](HowToLocalization)
   * [How to create a form with tabs](HowToFormTabs)
-  * [How to show fields from a referenced model] (HowToReferencedFields)
+  * [How to show fields from a referenced model](HowToReferencedFields)
   * [How to open a View or a Form at application start](HowToViewApplicationStart)
   * [How to add an action button to the toolbar in a View](HowToAction)
   * [How to force Form dimensions](HowToFormDimensions)
-  * [How to create search filters] (HowToFilters)
+  * [How to create search filters](HowToFilters)
   * [How to share the same layout between views](HowToShareLayouts)
   * [How to customize the application for phone or tablet](HowToMobile)
 
