@@ -1,4 +1,4 @@
-# Kitto tips & tricks and how-tos#
+# Kitto tips & tricks and how-tos #
 
 This page links to a growing collection of small articles about Kitto techniques, how-tos, tips & tricks. If you need an article covering a particular subject, or if you think you have something to contribute, let us know by [posting in the forum](https://groups.google.com/forum/#!forum/kitto-discuss).
 
