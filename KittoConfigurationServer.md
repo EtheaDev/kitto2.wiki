@@ -1,6 +1,6 @@
 # Introduction #
 
-Kitto is a Delphi application (or service) that uses [Delphi WebBroker] (http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) to provide a web server.
+Kitto is a Delphi application (or service) that uses [Delphi WebBroker](http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) to provide a web server.
 
 ---
 
@@ -10,7 +10,7 @@ Kitto already includes a copy of ExtJS 6.2 inside `Home/Resources/ext/` path.
 
 ---
 
-Now build and start a Kitto application, for example HelloKitto, and make sure the status bar in the main form says "Started". Then Navigate to:
+Now build and start a Kitto application, for example HelloKitto, and make sure the status bar in the main form says "Started". Then navigate to:
 ```
 http://localhost:2601/hellokitto/home
 ```
