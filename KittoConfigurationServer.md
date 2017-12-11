@@ -1,29 +1,9 @@
-# Introduction #
+# Introduction
 
-Kitto is a Delphi application (or service) that uses [Delphi WebBroker](http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) to provide a web server.
+A Kitto application is a Delphi application that can be deployed in many different forms (GUI application, Windows Service, ISAPI DLL, Apache module, Console application, and so on), as it supports's Delphi's [WebBroker](http://docwiki.embarcadero.com/RADStudio/Berlin/en/Creating_Web_Server_Applications_with_Web_Broker) architecture. For development and debugging, the GUI application variant is the easiest.
 
----
+You don't need a separate web server (although you can use one in production when deploying as ISAPI or Apache module, or if you want to use a web server as a proxy as explained [here](Proxy).
 
-## ExtJS 6##
+## ExtJS 6
 
-Kitto already includes a copy of ExtJS 6.2 inside `Home/Resources/ext/` path.
-
----
-
-Now build and start a Kitto application, for example HelloKitto, and make sure the status bar in the main form says "Started". Then navigate to:
-```
-http://localhost:2601/hellokitto/home
-```
-For TasKitto example:
-```
-http://localhost:2602/taskitto/home
-```
-For KEmployee example:
-```
-http://localhost:2603/kemployee/home
-```
-The `-host` parameter indicates the machine where your Kitto application is running. `localhost` is fine for development. Make sure the port number is the same as specified in the Kitto application's `Config.yaml` file (the default setting is `8080`).
-
----
-
-Remember that you **always** need to restart the application every time you edit `Config.yaml` in order for the changes to take effect.
+Kitto already includes a copy of ExtJS 6.2 inside its `Home/Resources/ext/` path, so you don't need to provide it.
