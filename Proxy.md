@@ -41,7 +41,7 @@ Just add a pair of `ProxyPass/ReverseProxyPass` inside an `<IfModule proxy_http_
 ```
 
 In the above example:
-* `hellokitto` is the application path. MUST be equal to the `AppPath` setting in Kitto's `Config.yaml` file, which default to the executable name converted to lower case.
+* `hellokitto` is the application path. MUST be equal to the `AppPath` setting in Kitto's `Config.yaml` file, which defaults to the executable name converted to lower case.
 * `localhost` is the name or IP address of the machine where the Kitto application is running, as seen from the web server.
 * `2601` is the TCP port the Kitto application listens on, as specified in the `Server/Port` `Config.yaml` setting.
 
@@ -62,7 +62,7 @@ Plus you will need to define an Apache alias to point the application's `/res` p
 
 ```
 <IfModule alias_module>
-  Alias /hellokitto/res/ "C:/Users/nandod/Work/HelloKittoProd/Home/Resources/"
+  Alias /hellokitto/res/ "C:/Users/nandod/Work/HelloKitto/Home/Resources/"
 </IfModule>
 ```
 
@@ -72,7 +72,7 @@ Make sure you enable the alias module:
 LoadModule alias_module modules/mod_alias.so
 ```
 
-You can also add `Application/HandleResources: False` in your application's `Config.yaml` to tell the application that it should not try to serve the resources, which will speed it up a bit:
+It is recommended that you also add `Application/HandleResources: False` in your application's `Config.yaml` to tell the application that it should not try to serve the resources, which will speed it up a bit:
 
 ```
 Application:
@@ -82,4 +82,4 @@ Application:
 ```
 
 ***
-Keep in mind that when using mixed mode you need to consolidate the Kitto\Home and YourApp\Home directories into one (which should be the latter), as the web server is not going to be able to look inside both directories as Kitto does. The easiest way to do that is creating a deployment script that copies the contents of these two folders in the same folder, overwriting any existing files.
+Keep in mind that when using mixed mode you need to consolidate the Kitto\Home and YourApp\Home directories into one (which should be the latter), as the web server is not going to be able to look inside both directories as Kitto does normally. The easiest way to do that is creating a deployment script that copies the contents of these two folders in the same folder, one after the other, overwriting any existing files during the second pass. In this way you will have flattened the normally hierarchical home folder structure that Kitto uses during development.
