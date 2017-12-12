@@ -16,7 +16,7 @@ Note: Kitto session management is not quite ready for load balancing as it's not
 
 # Using Apache as a proxy
 
-In order to deploy a Kitto application through an Apache-based proxy, just follow these steps (the concepts are the same and the mechanics are similar if you use a different web server, such a Nginix).
+In order to deploy a Kitto application through an Apache-based proxy, just follow these steps (the concepts are the same and the mechanics are similar if you use a different web server, such as Nginix).
 
 1. Enable the proxy_http module in Apache's config file `httpd.conf`. This usually translates to uncommenting the line
 `LoadModule proxy_http_module modules/mod_proxy_http.so`
