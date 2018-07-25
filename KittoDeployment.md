@@ -12,6 +12,8 @@ Plus, you need to provide the System Home directory. While during development th
 
 You might want to use a Web Server, such as Apache or nginx, as aproxy between your application and the network (in which case we recommend that you serve all static content off the `Resources` subdirectory directly from the separate web server), but you are not required to do so. Your kitto application is a stand-alone web server and you don't need anything else, especially in a development/testing environment.
 
+More details on using a Proxy with Kitto are available [here](Proxy).
+
 # Application Tools #
 
 In case your application uses one of the following tools you need to install specific software on the server:
