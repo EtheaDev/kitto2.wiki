@@ -18,9 +18,8 @@ Note: Kitto session management is not quite ready for load balancing as it's not
 
 In order to deploy a Kitto application through an Apache-based proxy, just follow these steps (the concepts are the same and the mechanics are similar if you use a different web server, such as Nginix).
 
-1. Enable the proxy_http module in Apache's config file `httpd.conf`. This usually translates to uncommenting the lines
-`LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`
-towards the beginning of the file.
+1. Enable the proxy_http module in Apache's config file `httpd.conf`. This usually translates to uncommenting the line: `LoadModule proxy_module modules/mod_proxy.so` and the line: `LoadModule proxy_http_module modules/mod_proxy_http.so` towards the beginning of the file.
+
 2. Add the ProxyPass and ReverseProxyPass definitions (and optionally the alias definition needed for the particular proxy variant you want to adopt.
 
 ## Proxy variants
@@ -57,7 +56,9 @@ In this mode you will need a different set of `ProxyPass/ReverseProxyPass` decla
 </IfModule>
 ```
 
-Note the addition of the `/app` path segment in order to tunnel only application requests (which are requests for dynamic content) through the proxy.
+Note the first ProxyPass resolve the home address of the application URL: `http://%host_apache_server%/hellokitto/home`
+
+The addition of the `/app` path segment in order to tunnel only application requests (which are requests for dynamic content) through the proxy.
 
 Plus you will need to define an Apache alias to point the application's `/res` path segment to the correct directory:
 
@@ -66,7 +67,14 @@ Plus you will need to define an Apache alias to point the application's `/res` p
   Alias /hellokitto/res/ "C:/KittoApps/HelloKitto/Home/Resources/"
 </IfModule>
 ```
-Plus the directory access
+
+Make sure you enable the alias module:
+
+```
+LoadModule alias_module modules/mod_alias.so
+```
+
+Obviously, the directory must be accessible by Apache:
 ```
 <Directory "C:/KittoApps/">
     AllowOverride None
@@ -74,12 +82,6 @@ Plus the directory access
     Order allow,deny
     Allow from all
 </Directory>
-```
-
-Make sure you enable the alias module:
-
-```
-LoadModule alias_module modules/mod_alias.so
 ```
 
 It is recommended that you also add `Application/HandleResources: False` in your application's `Config.yaml` to tell the application that it should not try to serve the resources, which will speed it up a bit:
