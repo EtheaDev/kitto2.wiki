@@ -18,8 +18,8 @@ Note: Kitto session management is not quite ready for load balancing as it's not
 
 In order to deploy a Kitto application through an Apache-based proxy, just follow these steps (the concepts are the same and the mechanics are similar if you use a different web server, such as Nginix).
 
-1. Enable the proxy_http module in Apache's config file `httpd.conf`. This usually translates to uncommenting the line
-`LoadModule proxy_http_module modules/mod_proxy_http.so`
+1. Enable the proxy_http module in Apache's config file `httpd.conf`. This usually translates to uncommenting the lines
+`LoadModule proxy_module modules/mod_proxy.so` and `LoadModule proxy_http_module modules/mod_proxy_http.so`
 towards the beginning of the file.
 2. Add the ProxyPass and ReverseProxyPass definitions (and optionally the alias definition needed for the particular proxy variant you want to adopt.
 
@@ -51,6 +51,7 @@ In this mode you will need a different set of `ProxyPass/ReverseProxyPass` decla
 
 ```
 <IfModule proxy_http_module>
+  ProxyPass "/hellokitto/home" "http://localhost:2601/hellokitto/home"
   ProxyPass "/hellokitto/app" "http://localhost:2601/hellokitto/app"
   ProxyPassReverse "/hellokitto/app" "http://localhost:2601/hellokitto/app"
 </IfModule>
@@ -62,8 +63,17 @@ Plus you will need to define an Apache alias to point the application's `/res` p
 
 ```
 <IfModule alias_module>
-  Alias /hellokitto/res/ "C:/Users/nandod/Work/HelloKitto/Home/Resources/"
+  Alias /hellokitto/res/ "C:/KittoApps/HelloKitto/Home/Resources/"
 </IfModule>
+```
+Plus the directory access
+```
+<Directory "C:/KittoApps/">
+    AllowOverride None
+    Options None
+    Order allow,deny
+    Allow from all
+</Directory>
 ```
 
 Make sure you enable the alias module:
