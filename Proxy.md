@@ -50,7 +50,6 @@ In this mode you will need a different set of `ProxyPass/ReverseProxyPass` decla
 
 ```
 <IfModule proxy_http_module>
-  ProxyPass "/hellokitto/home" "http://localhost:2601/hellokitto/home"
   ProxyPass "/hellokitto/app" "http://localhost:2601/hellokitto/app"
   ProxyPassReverse "/hellokitto/app" "http://localhost:2601/hellokitto/app"
 </IfModule>
