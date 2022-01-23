@@ -21,4 +21,6 @@ Start [here](Kitto%20at%20a%20glance) for further information.
 
 Visit [this site](http://www.ethea.it/kitto_demo.html) for online demos.
 
+![Delphi 10.4 Sydney Support](https://github.com/EtheaDev/kitto/wiki/images/SupportingDelphi.jpg)
+
 Happy Kittoing!
